@@ -1,0 +1,294 @@
+{
+  "ATLAS: Agentic Taxonomy of Large-Scale Software Ecosystems": {
+    "status": "available",
+    "summary": "The open-source ecosystem on GitHub lacks a systematic hierarchical taxonomy of software repositories. We present ATLAS, the first framework that automatically constructs a hierarchical taxonomy for software repositories and classifies projects into it",
+    "figure": "atlas-agentic-taxonomy-of-large-scale-software-ecosystems-representative.png",
+    "caption": "Figure 1: Overview of the ATLAS framework. Top left: ATLAS constructs the taxonomy through breadth-first top-down traversal, processing one node at a time. Top right: At each node, the Designer Agent proposes a splitting dimension, the Classifier Agent assigns repositories, and c",
+    "page": 3
+  },
+  "CaVulner: Automated Context-Aware Identification of Vulnerable Versions": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "CCMG: Enhancing Conventional Commit Message Generation with Hierarchical Context": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "RustDAP: Lightweight Rust Vulnerability Detection Method via LLM-based Data Augmentation and Semantic-Structural Prompting": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Break to Adapt: Knowledge-Based Updates of Breaking Dependencies in JavaScript": {
+    "status": "available",
+    "summary": "The paper studies how JavaScript libraries document breaking changes and finds that 83.8% maintain records, though these records are often fragmented or vague. It introduces BDUpdater, an agent-based framework that mines and structures this knowledge to locate affected client code and guide LLM-based migrations; evaluation on 13 libraries and 84 clients reports semantically equivalent repairs for 90.5% of breaking updates at about $0.05 per client.",
+    "figure": "break-to-adapt-knowledge-based-updates-of-breaking-dependencies-in-javas-representative.png",
+    "caption": "Fig. 2. The overview of BDUpdater.",
+    "page": 10
+  },
+  "One Trigger, Multiple Victims: Clean-Label Neighborhood Backdoor Attacks on Graph Neural Networks": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Causality-aware Safety Testing for Autonomous Driving Systems": {
+    "status": "available",
+    "summary": "Simulation-based testing is essential for evaluating the safety of Autonomous Driving Systems (ADSs). For instance, identical motion commands can produce different collision risks in varying scenes, and the same collision may result from different commands under different scenarios. In this paper, we propose a novel causality-aware fuzzing technique, Causal-Fuzzer, to enable efficient and comprehensive testing of ADSs by exploring causally diverse",
+    "figure": "causality-aware-safety-testing-for-autonomous-driving-systems-representative.png",
+    "caption": "Fig. 2: The framework of Causal-Fuzzer. It contains a causal-driven mutation strategy and a causality-based feedback method.",
+    "page": 5
+  },
+  "Cutting the Gordian Knot: Detecting Malicious PyPI Packages via a Knowledge-Mining Framework": {
+    "status": "available",
+    "summary": "The Python Package Index (PyPI) has become a target for malicious actors, yet existing detection tools generate false positive rates of 15-30%, incorrectly flagging one-third of legitimate packages as malicious. To address this challenge, we propose PYGUARD, a knowledge-driven framework that converts detection failures into useful behavioral knowledge by extracting patterns from existing tools’ false positives and negatives. The behavioral patterns show cross-ecosystem applicability with 98.07% accuracy on NPM packages, demonstrating that semantic understanding enables knowledge transfer across programming…",
+    "figure": "cutting-the-gordian-knot-detecting-malicious-pypi-packages-via-a-knowled-representative.png",
+    "caption": "Figure 2: Overview of Hierarchical Behavior Pattern Mining and Detection Framework",
+    "page": 4
+  },
+  "Bridging Expert Reasoning and LLM Detection: A Knowledge-Driven Framework for Malicious Packages": {
+    "status": "available",
+    "summary": "Open-source ecosystems such as NPM and PyPI are increasingly targeted by supply chain attacks, yet existing detection methods either depend on fragile handcrafted rules or data-driven features that fail to capture evolving attack semantics. Experiments on 4,027 real-world packages show thatIntelGuardachieves 99% accuracy and a 0.50% false positive rate, while maintaining 96.5% accuracy on obfuscated",
+    "figure": "bridging-expert-reasoning-and-llm-detection-a-knowledge-driven-framework-representative.png",
+    "caption": "Figure 1: Framework of the IntelGuard",
+    "page": 3
+  },
+  "Scratching the Iceberg: Unveiling the Outdated Third-Party Native Libraries in Android Apps": {
+    "status": "available",
+    "summary": "Android apps increasingly rely on third-party native C/C++ libraries to deal with low-latency performance and mature functionality, making them a central driver of capability across production deployments. Moreover, AndroidN L is also validated to be useful regarding improving native library detection for Android, the experiments show that the state-of-the-art (SOTA) software composition analysis (SCA) tools (i.e., LibRARIAN) can be improved by at least 78.4% on",
+    "figure": "scratching-the-iceberg-unveiling-the-outdated-third-party-native-librari-representative.png",
+    "caption": "Fig. 1: Overview of this paper",
+    "page": 3
+  },
+  "IntelliRadar: A Comprehensive Platform to Pinpoint Malicious Package Information from Cyber Intelligence": {
+    "status": "available",
+    "summary": "Malicious packages in public registries pose serious threats to software supply chain security. As a result, we constructed a comprehensive malicious package database containing 34,313 malicious NPM and PyPI package",
+    "figure": "intelliradar-a-comprehensive-platform-to-pinpoint-malicious-package-info-representative.png",
+    "caption": "Figure 2: Workflow of the IntelliRadar",
+    "page": 4
+  },
+  "Semantic-Enhanced Automatic Refinement of Architecture Recovery Results Using LLMs": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Towards Secure Code Generation with LLMs: A Study on Common Weakness Enumeration": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "DroidNative: A Greedy-Constructed Large-Scale Indexing for Android Native Libraries": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "BinStruct: Binary Structure Recovery Combining Static Analysis and Semantics": {
+    "status": "available",
+    "summary": "Binary reverse engineering is foundational to various tasks such as malware analysis and vulnerability detection. To bridge this gap, we propose BinStruct, a novel binary structure recovery framework that recovers both file and module structures from binaries. Case studies on Libxml2 and PredatorTheStealer demonstrate BinStruct’s effectiveness on security tasks like attack surface analysis and malware",
+    "figure": "binstruct-binary-structure-recovery-combining-static-analysis-and-semant-representative.png",
+    "caption": "Fig. 1. Overview of our approach",
+    "page": 2
+  },
+  "Vulnerability-Affected Versions Identification: How Far Are We?": {
+    "status": "available",
+    "summary": "Identifying which software versions are affected by a vulnerability is critical for patching, risk mitigation. In this paper, we present the first comprehensive empirical study of vulnerability-affected versions identification. Although ensemble strategies can improve results by up to 10.1%, overall accuracy remains below 60.0%, highlighting the need for fundamentally new",
+    "figure": "vulnerability-affected-versions-identification-how-far-are-we-representative.png",
+    "caption": "Figure 1. Overview of Our Study",
+    "page": 2
+  },
+  "Open Source, Hidden Costs: A Systematic Literature Review on OSS License Management": {
+    "status": "available",
+    "summary": "Integrating third-party software components is a common practice in modern software development, offering significant advantages in terms of efficiency and",
+    "figure": "open-source-hidden-costs-a-systematic-literature-review-on-oss-license-m-representative.png",
+    "caption": "Fig. 1. Overview of literature retrieval and selection process",
+    "page": 3
+  },
+  "Evolaris: A Roadmap to Self-Evolving Software Intelligence Management": {
+    "status": "available",
+    "summary": ".In recent years, the landscape of software threats has become significantly more dynamic and",
+    "figure": "evolaris-a-roadmap-to-self-evolving-software-intelligence-management-representative.png",
+    "caption": "Figure 1 presents the overview roadmap of Evolaris. Specifically, it contains two major parts: 1) Intelligence Discovery: this part focuses on the collection of",
+    "page": 2
+  },
+  "Towards the Versioning of LLM-Agent-Based Software": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Doctor: Optimizing Container Rebuild Efficiency by Instruction Re-Orchestration": {
+    "status": "available",
+    "summary": "Doctor reorders Dockerfile instructions using dependency analysis, historical modification frequency, and weighted topological sorting so frequently changed steps invalidate less cached work. Across 2,000 GitHub repositories, it improves 92.75% of Dockerfiles and reduces rebuild time by 26.5% on average while preserving functional similarity in 86.2% of cases.",
+    "figure": "doctor-optimizing-container-rebuild-efficiency-by-instruction-re-orchest-representative.png",
+    "caption": "Fig. 2. Overviews of Doctor",
+    "page": 5
+  },
+  "Fixing Outside the Box: Uncovering Tactics for Open-Source Security Issue Management": {
+    "status": "available",
+    "summary": "To copy otherwise, or republish, to post on servers or to redistribute to lists, requires prior specific permission and/or a fee. Liu et al. [64] proposed DTReme to exhaustively explore all possible dependency resolutions to find possible version-adjustment-based remediation tactics for NPM projects, Zhang et al. [83] joint major concerns, such as compatibility [82], vulnerability reachability [79], and dependency conflicts [74], to propose an integrated solution for vulnerability remediation for Java",
+    "figure": "fixing-outside-the-box-uncovering-tactics-for-open-source-security-issue-representative.png",
+    "caption": "Fig. 1. Overview of This Empirical Study",
+    "page": 5
+  },
+  "Drop the Golden Apples: Identifying Third-Party Reuse by DB-Less Software Composition Analysis": {
+    "status": "available",
+    "summary": "The prevalent use of third-party libraries (TPLs) in modern software development introduces significant security and compliance risks, necessitating the implementation of Software Composition Analysis (SCA) to manage these threats. To this end, after referring to the evolution of LLM applications in terms of external data interactions, we propose the first framework of DB-Less SCA, to get rid of the traditional heavy database and embrace the flexibility of LLMs to mimic the manual analysis of security analysts to retrieve identical evidence and confirm the identity of TPLs by supportive information from the open…",
+    "figure": "drop-the-golden-apples-identifying-third-party-reuse-by-db-less-software-representative.png",
+    "caption": "Figure 1: Overview of LiveSCA",
+    "page": 3
+  },
+  "Demystifying Rust Unstable Features at Ecosystem Scale: Evolution, Propagation, and Mitigation": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Why the Proof Fails in Different Versions of Theorem Provers: An Empirical Study of Compatibility Issues in Isabelle": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Characterizing and Detecting Python Version Incompatibilities Caused by Inconsistent Version Specifications": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Towards Unveiling Vulnerability Remediation Tactics from OSS Community": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "The Software Genome Project: Unraveling Software Through Genetic Principles": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Catch the Butterfly: Peeking into the Terms and Conflicts among SPDX Licenses": {
+    "status": "available",
+    "summary": "The widespread adoption of third-party libraries (TPLs) in software development has significantly accelerated the creation of modern software. Next, we further propose a standardized set of license terms to capture and label existing mainstream licenses with high",
+    "figure": "catch-the-butterfly-peeking-into-the-terms-and-conflicts-among-spdx-lice-representative.png",
+    "caption": "Fig. 2: The overview of data processing on term extraction.",
+    "page": 3
+  },
+  "Empirical Analysis of Vulnerabilities Life Cycle in Golang Ecosystem": {
+    "status": "available",
+    "summary": "Open-source software (OSS) greatly facilitates program development for developers. This approach can result in delays in the dissemination of patches and unresolved",
+    "figure": "empirical-analysis-of-vulnerabilities-life-cycle-in-golang-ecosystem-representative.png",
+    "caption": "Figure 1: Overview of our work",
+    "page": 3
+  },
+  "ModuleGuard: Understanding and Detecting Module Conflicts in Python Ecosystem": {
+    "status": "available",
+    "summary": "Python has become one of the most popular programming languages for software development due to its simplicity, readability, and versatility. We propose a novel technique called InstSimulator, which leverages semantics and installation simulation to achieve accurate and efficient module",
+    "figure": "moduleguard-understanding-and-detecting-module-conflicts-in-python-ecosy-representative.png",
+    "caption": "Figure 2: Overview of our work.",
+    "page": 4
+  },
+  "FedMut: Generalized Federated Learning via Stochastic Mutation": {
+    "status": "available",
+    "summary": "Although Federated Learning (FL) enables collaborative model training without sharing the raw data of clients, it encounters low-performance problems caused by various heterogeneous scenarios. Due to the limitation of dispatching the same global model to clients for local training, traditional Federated Average (FedAvg)-based FL models face the problem of easily getting stuck into a sharp solution, which results in training a low-performance global",
+    "figure": "fedmut-generalized-federated-learning-via-stochastic-mutation-representative.png",
+    "caption": "Figure 2 illustrates an example of our motivation. The two subﬁgures show the same loss landscape of the global model. Here, the landscape has two optimal areas, i.e., a ﬂat area on the left of each subﬁgure and a sharp area on the right of each subﬁgure, respectively. Figure 2(a",
+    "page": 3
+  },
+  "Demystifying Compiler Unstable Feature Usage and Impacts in the Rust Ecosystem": {
+    "status": "available",
+    "summary": "Rust programming language is gaining popularity rapidly in building reliable and secure systems due to its security guarantees and outstanding performance. We propose novel techniques for extracting RUF precisely, and to assess its impact on the entire ecosystem quantitatively, we accurately resolve package",
+    "figure": "demystifying-compiler-unstable-feature-usage-and-impacts-in-the-rust-eco-representative.png",
+    "caption": "Figure 1: Architecture overview of our work.",
+    "page": 2
+  },
+  "Software Architecture Recovery with Information Fusion": {
+    "status": "available",
+    "summary": "Understanding the architecture is vital for effectively maintaining and managing large software systems. To address these limitations, we propose SARIF, a fully automated architecture recovery technique, which incorporates three types of comprehensive information, including dependencies, code text and folder structure. The experimental results show that SARIF is 36.1% more accurate than the best of the ∗Chengwei Liu is the corresponding author Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made or distributed…",
+    "figure": "software-architecture-recovery-with-information-fusion-representative.png",
+    "caption": "Figure 2: Overview of Our Approach",
+    "page": 3
+  },
+  "Software Composition Analysis for Vulnerability Detection: An Empirical Study on Java Projects": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Demystifying the Composition and Code Reuse in Solidity Smart Contracts": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Comparison and Evaluation on Static Application Security Testing (SAST) Tools for Java": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem": {
+    "status": "available",
+    "summary": "This work traces ecosystem-wide vulnerability persistence to upstream libraries that block patched dependency versions. It proposes Ranger, which restores compatible secure version ranges and alerts blocking libraries; the evaluation reports restoring 75.64% of ranges and automatically remediating 90.32% of vulnerable downstream projects.",
+    "figure": "mitigating-persistence-of-open-source-vulnerabilities-in-maven-ecosystem-representative.png",
+    "caption": "Fig. 1: Overview",
+    "page": 2
+  },
+  "Who is the Real Hero? Measuring Developer Contribution via Multi-dimensional Data Integration": {
+    "status": "available",
+    "summary": "Proper incentives are important for motivating developers in open-source communities, which is crucial for maintaining the development of open-source software healthy. To this end, we propose CVALUE , a multidimensional information fusion-based approach to measure developer contributions. Experimental results show that CV ALUE outperforms other approaches by 19.59% on 10 real-world projects with manually labeled ground",
+    "figure": "who-is-the-real-hero-measuring-developer-contribution-via-multi-dimensio-representative.png",
+    "caption": "Figure 1 illustrates the overview of CVALUE, which have three steps. In the first step, four kinds of information are extracted from the files, which are program dependence graph (PDG), abstract syntax tree (AST) edit scripts, call graph, and complexity metrics. In the second ste",
+    "page": 2
+  },
+  "An Empirical Study of Malicious Code In PyPI Ecosystem": {
+    "status": "available",
+    "summary": "PyPI provides a convenient and accessible package management platform to developers, enabling them to quickly implement specific functions and improve work efficiency. We also present some suggested mitigations to improve the security of the Python open-source",
+    "figure": "an-empirical-study-of-malicious-code-in-pypi-ecosystem-representative.png",
+    "caption": "Fig. 2: Malicious package collection and verification workflow",
+    "page": 3
+  },
+  "Aster: Automatic Speech Recognition System Accessibility Testing for Stutterers": {
+    "status": "available",
+    "summary": "The popularity of automatic speech recognition (ASR) systems nowadays leads to an increasing need for improving their accessibility. To address the challenge, we propose ASTER , a technique for automatically testing the accessibility of ASR systems. We conduct a comprehensive evaluation of ASTER and find that it significantly increases the word error rate, match error rate, and word information loss in the evaluated ASR",
+    "figure": "aster-automatic-speech-recognition-system-accessibility-testing-for-stut-representative.png",
+    "caption": "Fig. 1 shows an overview of ASTER. ASTER is capable of testing multiple ASR systems simultaneously. The overall inputs of ASTER are the benign audio files without stuttering while the overall outputs are the audio files with simulated stuttering which can cause failure in at leas",
+    "page": 2
+  },
+  "Ambush from All Sides: Understanding Security Threats in Open-Source Software CI/CD Pipelines": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "A Comprehensive Study on Quality Assurance Tools for Java": {
+    "status": "available",
+    "summary": "Quality assurance (QA) tools are receiving more and more attention and are widely used by",
+    "figure": "a-comprehensive-study-on-quality-assurance-tools-for-java-representative.png",
+    "caption": "Figure 1: Overview of our study",
+    "page": 2
+  },
+  "Compatible Remediation on Vulnerabilities from Third-Party Libraries for Java Projects": {
+    "status": "available",
+    "summary": "With the increasing disclosure of vulnerabilities in open-source software, software composition analysis (SCA) has been widely applied to reveal third-party libraries and the associated vulnerabilities in software projects. To this end, we propose Co mpatible R emediation of Third-pa rty l ibraries (C ORAL ) for Maven projects to ﬁx vulnerabilities without breaking the",
+    "figure": "compatible-remediation-on-vulnerabilities-from-third-party-libraries-for-representative.png",
+    "caption": "Fig. 1: Overview of CORAL",
+    "page": 4
+  },
+  "Has My Release Disobeyed Semantic Versioning? Static Detection Based On Semantic Differencing": {
+    "status": "available",
+    "summary": "To enhance the compatibility in the version control of Java Thirdparty Libraries (TPLs), Maven adopts Semantic Versioning (SemVer) to standardize the underlying meaning of versions, but users could still confront abnormal execution and crash after upgrades even if compilation and linkage succeed. To detect SemB issues over compatible upgrades ( Patch and Minor) by SemVer rules, we conduct an empirical study on 180 SemB issues to understand the root causes, inspired by which, we propose Sembid (Semantic Breaking Issue Detector) to statically detect such issues of TPLs for developers and",
+    "figure": "has-my-release-disobeyed-semantic-versioning-static-detection-based-on-s-representative.png",
+    "caption": "Fig. 1. Overview of Sembid",
+    "page": 5
+  },
+  "Towards Understanding Third-party Library Dependency in C/C++ Ecosystem": {
+    "status": "available",
+    "summary": "Third-party libraries (TPLs) are frequently reused in software to reduce development cost and the time to market. However, external library dependencies may introduce vulnerabilities into host applications. Based on the extracted dependencies, we provide the results and findings of an empirical study, which aims at understanding the characteristics of the TPL",
+    "figure": "towards-understanding-third-party-library-dependency-in-c-c-ecosystem-representative.png",
+    "caption": "Figure 1: Overview of our work",
+    "page": 3
+  },
+  "Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem": {
+    "status": "available",
+    "summary": "Third-party libraries with rich functionalities facilitate the fast development of JavaScript software, leading to the explosive growth of the NPM ecosystem. To fill this gap, we propose a knowledge graph-based dependency resolution, which resolves the inner dependency relations of dependencies as trees (i.e., dependency trees), and investigates the security threats from vulnerabilities in dependency trees at a large scale. Based on it, we propose a novel algorithm (DTResolver) to statically and precisely resolve dependency trees, as well as transitive vulnerability propagation paths, for each package by taking…",
+    "figure": "demystifying-the-vulnerability-propagation-and-its-evolution-via-depende-representative.png",
+    "caption": "Figure 1 demonstrates the overview of our work, including the dependency-vulnerability knowledge graph construction (Section 3), dependency tree resolution, vulnerable path identification, and their validations (Section 4), a large-scale empirical study (Section 5) and discussion",
+    "page": 2
+  },
+  "An Approach to Generate the Traceability Between Restricted Natural Language Requirements and AADL Models": {
+    "status": "available",
+    "summary": "Requirements traceability is broadly recognized as a critical element of any rigorous software development process, especially for building safety-critical software (SCS) systems. Modeldriven development (MDD) is increasingly used to develop SCS in many domains, such as automotive and aerospace. To bridge the gap between natural language requirements (NLRs) and AADL models, we propose an approach to generate the traceability links between NLRs and AADL",
+    "figure": "an-approach-to-generate-the-traceability-between-restricted-natural-lang-representative.png",
+    "caption": "Fig. 4. Overview of the traceability links for each implementation scenario. (a) Implementation of new requirements. (b) Implementation of changed requirements. (c) Implementation of design reﬁnement.",
+    "page": 5
+  },
+  "Hierarchical Behavior Annex: Towards an AADL Functional Specification Extension": {
+    "status": "available",
+    "summary": "AADL is a modeling language to design and analyze embedded real-time systems and is widely used to model safety-critical systems. At present, there is no mechanism to represent hierarchical automata in the behavioral annex. Although we can model a system with AADL’s own hierarchical description capabilities, it will result in a large amount of",
+    "figure": "hierarchical-behavior-annex-towards-an-aadl-functional-specification-ext-representative.png",
+    "caption": "Fig. 1. Global view of an AADL-based development",
+    "page": 2
+  },
+  "Approach for generating AADL model based on restricted natural language requirement template": {
+    "status": "available",
+    "summary": "The paper defines a semi-structured restricted-natural-language template to reduce ambiguity in embedded-software requirements, then uses an abstract syntax graph to translate those requirements into AADL models while recording traceability links. An OSATE plugin and a spacecraft guidance, navigation, and control case study demonstrate the approach.",
+    "figure": "approach-for-generating-aadl-model-based-on-restricted-natural-language--representative.png",
+    "caption": "Fig.1 Framework of generating AADL model based on restricted natural language requirement template",
+    "page": 3
+  }
+}
