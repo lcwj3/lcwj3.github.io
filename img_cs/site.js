@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    fetch('./img_cs/paper_insights.json', { cache: 'no-store' })
+    fetch('./img_cs/paper_insights.json?v=20260712c', { cache: 'no-store' })
       .then(response => response.ok ? response.json() : Promise.reject(new Error('insights unavailable')))
       .then(insights => {
         publicationEntries.forEach(entry => {
@@ -167,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (insight.figure) {
             const figure = document.createElement('figure');
             const image = document.createElement('img');
-            image.src = `./img_cs/paper_figures/${insight.figure}?v=20260712b`;
+            image.src = `./img_cs/paper_figures/${insight.figure}?v=20260712c`;
             image.alt = insight.caption || `Representative figure from ${title}`;
             image.loading = 'lazy';
             const caption = document.createElement('figcaption');
