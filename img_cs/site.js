@@ -122,7 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
       ['Scratching the Iceberg: Unveiling the Outdated Third-Party Native Libraries', 'https://sen-chen.github.io/pdf/C60-SANER2026-Scratching%20the%20Iceberg%20Unveiling%20the%20Outdated%20Third-Party%20Native%20Libraries%20in%20Android%20Apps.pdf'],
       ['FedMut: Generalized Federated Learning via Stochastic Mutation', 'https://ojs.aaai.org/index.php/AAAI/article/download/29146/30169']
     ]);
-    [...main.querySelectorAll('p')].forEach((entry, index) => {
+    const publicationEntries = [...main.querySelectorAll('p')];
+    publicationEntries.forEach((entry, index) => {
       if (!entry.textContent.trim()) return;
       entry.classList.add('publication-card');
       entry.style.setProperty('--order', index);
@@ -132,6 +133,58 @@ document.addEventListener('DOMContentLoaded', () => {
         if (match) mediaLink.href = match[1];
       }
     });
+
+    fetch('./img_cs/paper_insights.json', { cache: 'no-store' })
+      .then(response => response.ok ? response.json() : Promise.reject(new Error('insights unavailable')))
+      .then(insights => {
+        publicationEntries.forEach(entry => {
+          if (!entry.classList.contains('publication-card')) return;
+          const quoted = [...entry.textContent.matchAll(/"([^"]+)"/g)].map(match => match[1]);
+          const title = quoted.sort((a, b) => b.length - a.length)[0]?.replace(/,$/, '');
+          const insight = title ? insights[title] : null;
+          if (!insight) return;
+
+          const toggle = document.createElement('button');
+          toggle.type = 'button';
+          toggle.className = 'insight-toggle';
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.textContent = 'Paper insight';
+
+          const panel = document.createElement('aside');
+          panel.className = `paper-insight ${insight.status === 'available' ? 'is-available' : 'is-unavailable'}`;
+          panel.setAttribute('aria-label', `Summary of ${title}`);
+
+          const copy = document.createElement('div');
+          copy.className = 'paper-insight-copy';
+          const label = document.createElement('span');
+          label.className = 'insight-label';
+          label.textContent = insight.status === 'available' ? 'Based on the paper full text' : 'Full text unavailable';
+          const summary = document.createElement('p');
+          summary.textContent = insight.status === 'available' ? insight.summary : 'Paper full text is currently unavailable, so no speculative summary is provided.';
+          copy.append(label, summary);
+          panel.appendChild(copy);
+
+          if (insight.figure) {
+            const figure = document.createElement('figure');
+            const image = document.createElement('img');
+            image.src = `./img_cs/paper_figures/${insight.figure}?v=20260712b`;
+            image.alt = insight.caption || `Representative figure from ${title}`;
+            image.loading = 'lazy';
+            const caption = document.createElement('figcaption');
+            caption.textContent = `${insight.caption || 'Representative figure'} · p. ${insight.page}`;
+            figure.append(image, caption);
+            panel.appendChild(figure);
+          }
+
+          toggle.addEventListener('click', event => {
+            event.stopPropagation();
+            const expanded = entry.classList.toggle('insight-expanded');
+            toggle.setAttribute('aria-expanded', String(expanded));
+          });
+          entry.append(toggle, panel);
+        });
+      })
+      .catch(() => {});
   }
 
   [...main.querySelectorAll(':scope > p')].filter(p => !p.textContent.trim()).forEach(p => p.remove());
