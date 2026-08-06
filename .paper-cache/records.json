@@ -1,5 +1,37 @@
 [
   {
+    "title": "How Effective Are NPM Malicious Package Detectors? A Large-Scale Empirical Study",
+    "href": "",
+    "venue": "(ASE'26, CCF-A)",
+    "slug": "how-effective-are-npm-malicious-package-detectors-a-large-scale-empirica",
+    "pdf_url": null,
+    "status": "unavailable"
+  },
+  {
+    "title": "One Is Not Enough: The Untold Story of Multiple Security Patches for One Vulnerability",
+    "href": "",
+    "venue": "(ASE'26, CCF-A)",
+    "slug": "one-is-not-enough-the-untold-story-of-multiple-security-patches-for-one",
+    "pdf_url": null,
+    "status": "unavailable"
+  },
+  {
+    "title": "Benchmarking Automated Security Patch Backporting: How Far Are We?",
+    "href": "",
+    "venue": "(ASE'26, CCF-A)",
+    "slug": "benchmarking-automated-security-patch-backporting-how-far-are-we",
+    "pdf_url": null,
+    "status": "unavailable"
+  },
+  {
+    "title": "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects",
+    "href": "",
+    "venue": "(ASE'26, CCF-A)",
+    "slug": "implicit-yet-impactful-understanding-hidden-dependencies-in-java-projects",
+    "pdf_url": null,
+    "status": "unavailable"
+  },
+  {
     "title": "ATLAS: Agentic Taxonomy of Large-Scale Software Ecosystems",
     "href": "https://arxiv.org/pdf/2606.21597",
     "venue": "(ASE'26, CCF-A)",

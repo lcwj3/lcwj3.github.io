@@ -1,4 +1,20 @@
 {
+  "How Effective Are NPM Malicious Package Detectors? A Large-Scale Empirical Study": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "One Is Not Enough: The Untold Story of Multiple Security Patches for One Vulnerability": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Benchmarking Automated Security Patch Backporting: How Far Are We?": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
+  "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects": {
+    "status": "unavailable",
+    "summary": "Paper full text is currently unavailable."
+  },
   "ATLAS: Agentic Taxonomy of Large-Scale Software Ecosystems": {
     "status": "available",
     "summary": "ATLAS combines LLM knowledge with real repository distributions to construct and iteratively refine a hierarchical taxonomy of open-source projects. Evaluated on 54,387 GitHub repositories, it achieves an 83.13% taxonomy-quality F-score on the benchmark, exceeds the best baseline by 15 percentage points, and improves software-alternative discovery to 85.71% precision at rank one.",
