@@ -3,52 +3,58 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#203f70">
 	<title>刘承威 个人主页 - 南开大学</title>
-	<link type="text/css" rel="stylesheet" href="./img_cs/main.css">
+	<link type="text/css" rel="stylesheet" href="./img_cs/main.css?v=20261222">
 </head>
-<body link="blue" vlink="blue">
+<body class="home-page">
 	<div class="outer"></div>
 	<div class="main">
-		<div class="title">刘承威 个人主页&nbsp;&nbsp;<a href="index.html">[English]</a>&nbsp;<a href="pubs.html" target="_blank">[论文]</a>&nbsp;
-			<a href="https://scholar.google.com/citations?user=96s3pKUAAAAJ" target="_blank">[Google Scholar]</a>&nbsp;
-			<a href="https://www.researchgate.net/profile/Chengwei-Liu-4" target="_blank">[ResearchGate]</a>
-		</div>
-		<hr>
-		<table border="0" width="100%" cellpadding="0">
-		<tbody><tr> 
-		<td width="30%" align="center">
-		<img src="./img_cs/chengwei.jpg" width="40%"></td>
-		<td width="1%" align="center">
-			</td>
-		<td width="70%" class="intro">
-			刘承威（Chengwei Liu）
-			<br>
-			教授（Full Professor）
-			<br>
-			密码与网络空间安全学院，南开大学
-			<br>
-			津南校区计算机学院大楼，天津海河教育园区同砚路38号，天津，中国，300350
-			<br>
-			chengwei.liu@nankai.edu.cn
-		</td>
-		<!-- <td width="30%"><img src="./img_cs/keywords.png" width="50%"></img><img src="./img_cs/ai.png" width="40%"></img>-->
-</tbody>
-</table>
-		<hr>
-		<p style="text-align:justify">
-			本人目前在南开大学密码与网络空间安全学院任教授（<a href="https://www.nankai.edu.cn/" target="_blank">南开大学</a>）。本人是 <a href="https://nksseclab.github.io/" target="_blank">NKSSecLab</a> 成员，实验室由 <a href="https://sen-chen.github.io/" target="_blank">陈森</a> 教授负责。本人同时隶属于 <a href="https://cc.nankai.edu.cn/2021/0323/c13619a548877/page.htm" target="_blank">刘哲理</a> 教授课题组。
-			<br>
-			<br>
-			研究方向主要聚焦于<font color="blue" size="4px">软件安全</font>，包括程序分析、开源软件安全、软件供应链安全、开源治理、新型智能体软件安全与治理等。
-			<br>
-			<br>
-			此前，本人于南洋理工大学（<a href="http://ntu.edu.sg/" target="_blank">南洋理工大学</a>）计算与数据科学学院获得博士学位并从事博士后研究，导师为 <a href="https://personal.ntu.edu.sg/yangliu/" target="_blank">刘杨</a> 教授。
-			<br>
-			<br>
-			在此之前，本人于2016年获得南京航空航天大学学士学位，并于2019年获得硕士学位，导师为 <a href="http://faculty.nuaa.edu.cn/yangzhibin/en/index.htm" target="_blank">杨志斌</a> 教授（<a href="https://www.nuaa.edu.cn/" target="_blank">南京航空航天大学</a>）。
-	 	</p>
+		<nav class="site-nav" aria-label="主导航">
+			<a class="monogram" href="index_cn.html" aria-label="Chengwei Liu"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M32 10a16 16 0 1 0 0 22M20 11v15h18"/></svg></a>
+			<a href="index_cn.html" aria-current="page">首页</a>
+			<a href="pubs.html">论文</a>
+			<a class="language" href="index.html" lang="en"><svg aria-hidden="true"><use href="./img_cs/icons.svg#globe"/></svg>English</a>
+		</nav>
+		<header class="profile">
+			<img class="portrait" src="./img_cs/chengwei.jpg" alt="刘承威" width="413" height="591">
+			<div class="identity">
+				<h1>刘承威<span lang="en">（Chengwei Liu）</span></h1>
+				<div class="position">教授（Full Professor）</div>
+				<div class="college">密码与网络空间安全学院，南开大学</div>
+			</div>
+			<div class="contact">
+				<a href="mailto:chengwei.liu@nankai.edu.cn"><svg aria-hidden="true"><use href="./img_cs/icons.svg#mail"/></svg>chengwei.liu@nankai.edu.cn</a>
+				<address><svg aria-hidden="true"><use href="./img_cs/icons.svg#pin"/></svg>津南校区计算机楼448，天津海河教育园区同砚路38号，天津，中国，300350</address>
+			</div>
+			<div class="academic-links">
+				<a href="https://scholar.google.com/citations?user=96s3pKUAAAAJ" target="_blank" rel="noopener">Google Scholar<svg aria-hidden="true"><use href="./img_cs/icons.svg#external"/></svg></a>
+				<a href="https://www.researchgate.net/profile/Chengwei-Liu-4" target="_blank" rel="noopener">ResearchGate<svg aria-hidden="true"><use href="./img_cs/icons.svg#external"/></svg></a>
+			</div>
+		</header>
 
-		<hr>
-		<p><div class="subtitle">最新动态</div></p>
+		<div class="overview">
+			<section class="biography">
+				<h2>个人简介</h2>
+				<p>本人目前在南开大学密码与网络空间安全学院任教授（<a href="https://www.nankai.edu.cn/" target="_blank">南开大学</a>）。本人是 <a href="https://nksseclab.github.io/" target="_blank">NKSSecLab</a> 成员，实验室由 <a href="https://sen-chen.github.io/" target="_blank">陈森</a> 教授负责。本人同时隶属于 <a href="https://cc.nankai.edu.cn/2021/0323/c13619a548877/page.htm" target="_blank">刘哲理</a> 教授课题组。</p>
+				<p>研究方向主要聚焦于<font color="blue" size="4px">软件安全</font>，包括程序分析、开源软件安全、软件供应链安全、开源治理、新型智能体软件安全与治理等。</p>
+				<p>此前，本人于南洋理工大学（<a href="http://ntu.edu.sg/" target="_blank">南洋理工大学</a>）计算与数据科学学院获得博士学位并从事博士后研究，导师为 <a href="https://personal.ntu.edu.sg/yangliu/" target="_blank">刘杨</a> 教授。</p>
+				<p>在此之前，本人于2016年获得南京航空航天大学学士学位，并于2019年获得硕士学位，导师为 <a href="http://faculty.nuaa.edu.cn/yangzhibin/en/index.htm" target="_blank">杨志斌</a> 教授（<a href="https://www.nuaa.edu.cn/" target="_blank">南京航空航天大学</a>）。</p>
+			</section>
+			<section class="interests">
+				<h2>研究方向</h2>
+				<ul>
+					<li><svg aria-hidden="true"><use href="./img_cs/icons.svg#code"/></svg>程序分析</li>
+					<li><svg aria-hidden="true"><use href="./img_cs/icons.svg#branch"/></svg>开源软件安全</li>
+					<li><svg aria-hidden="true"><use href="./img_cs/icons.svg#chain"/></svg>软件供应链安全</li>
+					<li><svg aria-hidden="true"><use href="./img_cs/icons.svg#governance"/></svg>开源治理</li>
+					<li><svg aria-hidden="true"><use href="./img_cs/icons.svg#agent"/></svg>新型智能体软件安全与治理</li>
+				</ul>
+			</section>
+		</div>
+
+		<h2 class="subtitle">最新动态</h2>
+		<p><img src="./img_cs/new.gif">&nbsp; 2026年12月：论文 “The Seen and the Unseen: Evaluating Malicious Skill Detectors with a Runtime-Verified Benchmark” 被 <a href="https://conf.researchr.org/home/icse-2027" target="_blank" rel="noopener">ICSE 2027（CCF-A）</a> 接收！</p>
+		<p><img src="./img_cs/new.gif">&nbsp; 2026年12月：论文 “Inquiry Begins in Not-Knowing: Using Scaffolding Experiences to Correct Software Vulnerability Data” 被 <a href="https://conf.researchr.org/home/icse-2027" target="_blank" rel="noopener">ICSE 2027（CCF-A）</a> 接收！</p>
+		<p><img src="./img_cs/new.gif">&nbsp; 2026年12月：论文 “Detecting Business Logic Vulnerabilities in Smart Contracts through Contrastive Auditing” 被 <a href="https://conf.researchr.org/home/icse-2027" target="_blank" rel="noopener">ICSE 2027（CCF-A）</a> 接收！</p>
 		<p><img src="./img_cs/new.gif">&nbsp; 2026年12月：论文 “A Problem Well Stated Is Half Solved: How Reformulation Helps LLM Problem Solving” 被 <a href="https://aaai.org/aaai-conference/" target="_blank">AAAI 2027（CCF-A）</a> 接收！</p>
 		<p><img src="./img_cs/new.gif">&nbsp; 2026年11月：在 <a href="https://ml4cyber.github.io/26/" target="_blank" rel="noopener">ICDM 2026 ML4Cyber Workshop</a> 作特邀主题报告 “The Chicken or the Egg? From Data to Knowledge and Back in Malicious Component Analysis”。</p>
 		<p><img src="./img_cs/new.gif">&nbsp; 2026年10月：我们顺利举办了 <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank" rel="noopener">ASE 2026 Software Genomics Workshop</a>。</p>
@@ -173,7 +179,7 @@
 		<p><img src="./img_cs/new.gif">&nbsp; 2021年12月：论文 “Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem” 被 <a href="https://conf.researchr.org/home/icse-2022" target="_blank">ICSE 2022（CCF-A）</a> 接收！</p>
 
 		<hr>
-		<p><div class="subtitle">学术服务</div></p>	
+		<h2 class="subtitle">学术服务</h2>
 
 		<p> 会议主席：</p>
 		<p class="compact-list"> • <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank">ASE2026 Software Genomics Workshop</a><br>
@@ -219,7 +225,7 @@
 		<p class="compact-list"> • <em>Applied Sciences</em> &mdash; <a href="https://www.mdpi.com/journal/applsci/special_issues/41A50Y6D69" target="_blank" rel="noopener">Advanced Technologies for Network Security and Anomaly Detection</a></p>
 		
 		<hr>
-		<p><div class="subtitle">教学</div></p>	
+		<h2 class="subtitle">教学</h2>
 		<p class="compact-list"> 
 		 • 2024年春：SZ2006 / CZ2006 客座讲师<br>
 		 • 2023年秋：SZ2006 / CZ2006 Tutorial讲师<br>
@@ -235,6 +241,6 @@
 <div id="cntvlive2-is-installed"></div>
 
 </body>
-<script src="./img_cs/site.js"></script>
+<script src="./img_cs/site.js?v=20261222"></script>
 </html>
 

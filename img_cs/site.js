@@ -7,47 +7,18 @@ document.addEventListener('DOMContentLoaded', () => {
   nav?.classList.add('topbar');
   nav?.insertAdjacentHTML('afterbegin', `<span class="brand-name"><b>CHENGWEI</b><em>LIU</em></span>`);
 
-  const profile = main.querySelector('table');
-  if (profile && main.querySelector('.intro')) {
-    document.body.classList.add('home-page');
-    profile.classList.add('profile-hero');
-    const bio = [...main.children].find(el => el.matches('p[style*="justify"]'));
-    bio?.classList.add('bio-card');
-
-    const intro = profile.querySelector('.intro');
-    const firstBreak = intro.querySelector('br');
-    if (firstBreak) {
-      const nameLine = document.createElement('div');
-      nameLine.className = 'profile-name';
-      while (intro.firstChild && intro.firstChild !== firstBreak) nameLine.appendChild(intro.firstChild);
-      firstBreak.remove();
-      intro.insertAdjacentElement('afterbegin', nameLine);
-    }
-    const emailText = 'chengwei.liu@nankai.edu.cn';
-    intro.innerHTML = intro.innerHTML.replace(emailText, `<a class="email-button" href="mailto:${emailText}"><span class="email-label">${isChinese ? '邮件联系' : 'Email'}</span><strong>${emailText}</strong><span aria-hidden="true">↗</span></a>`);
-    intro.insertAdjacentHTML('beforeend', `<div class="research-tags">
-      <span>${isChinese ? '程序分析' : 'Program Analysis'}</span>
-      <span>${isChinese ? '开源安全' : 'Open-source Security'}</span>
-      <span>${isChinese ? '软件供应链' : 'Software Supply Chain'}</span>
-      <span>${isChinese ? '智能体安全' : 'Agentic Security'}</span>
-    </div>`);
-
-    const sideNav = document.createElement('aside');
-    sideNav.className = 'section-rail';
-    sideNav.setAttribute('aria-label', isChinese ? '页面章节' : 'Page sections');
-    main.appendChild(sideNav);
-
+  const homeNav = main.querySelector('.site-nav');
+  if (homeNav) {
     const subtitles = [...main.querySelectorAll('.subtitle')];
+    const language = homeNav.querySelector('.language');
     subtitles.forEach((heading, index) => {
-      const id = `section-${index + 1}`;
-      heading.id = id;
-      heading.dataset.index = String(index + 1).padStart(2, '0');
+      heading.id = 'section-' + (index + 1);
       const link = document.createElement('a');
-      link.href = `#${id}`;
+      link.href = '#' + heading.id;
       link.textContent = heading.textContent.trim();
-      sideNav.appendChild(link);
+      link.className = 'section-link';
+      homeNav.insertBefore(link, language);
     });
-
     const newsHeading = subtitles.find(el => /News|最新动态/.test(el.textContent));
     if (newsHeading) {
       const timeline = document.createElement('div');

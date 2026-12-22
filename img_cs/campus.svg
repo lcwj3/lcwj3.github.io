@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" fill="none" stroke="#668fb6" stroke-width="1">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".62" stop-color="white"/>
+      <stop offset=".82" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mist"><path fill="url(#fade)" stroke="none" d="M0 0h600v320H0z"/></mask>
+    <pattern id="windows" width="14" height="21" patternUnits="userSpaceOnUse">
+      <path fill="#cddfef" d="M3 3h7v13H3z"/><path stroke-width=".7" d="M6.5 3v13M3 7h7M1 17h11"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke-width=".65"/>
+    </pattern>
+    <g id="wing">
+      <path fill="#e7f1fb" d="M79 185h268v115H79z"/>
+      <path fill="url(#windows)" d="M85 189h261v105H85z"/>
+      <path d="M76 186h270M76 183h270M80 206h266M80 272h266M80 295h266"/>
+      <path fill="#edf6fd" d="M153 170h51v131h-51z"/>
+      <path fill="url(#windows)" d="M156 171h44v123h-44z"/>
+      <path d="M150 170h57v-4h-57zM153 174h51m-51 32h51m-51 66h51"/>
+      <path fill="url(#hatch)" d="M205 187h8v108h-8z"/>
+    </g>
+    <g id="column">
+      <path fill="#d1e3f3" d="M0 0h14v54H0z"/>
+      <path d="M2 0v54m5-54v54m5-54v54M0 10h14M0 25h14M0 40h14"/>
+      <path fill="#e9f4fb" d="M-5 0h5v54h-5zM-6 0h7v4h-7zm0 50h7v4h-7z"/>
+    </g>
+    <g id="tree">
+      <path fill="#d6e7f3" d="M0 0q-10 5-15-2-9 2-9-6-11-3-5-12-7-10 3-16-3-8 6-9-1-12 9-12 4-13 14-8 11-6 14 8 9-2 8 10 9 2 6 11 11 7 2 16 5 10-8 12-6 9-17 3Z"/>
+      <path d="m1 19 1-65M1-5l-16-20M2-14l15-18M2-25l-11-14m10 26-18-1m23-5 14-3"/>
+      <path stroke-width=".7" d="M-26-25q0-9 8-10-3-9 6-10M3-54q6-4 8 4m6 11q9 1 6 9M-17-8q-6-3-4-8"/>
+    </g>
+    <g id="grove">
+      <use href="#tree" transform="translate(0 0) scale(.86 .87)"/>
+      <use href="#tree" transform="translate(47 -8) scale(.78 1.25)"/>
+      <use href="#tree" transform="translate(84 5) scale(.95 1)"/>
+      <use href="#tree" transform="translate(25 11) scale(.64 .75)"/>
+    </g>
+  </defs>
+  <g mask="url(#mist)">
+    <circle cx="421" cy="137" r="92" fill="#fff" opacity=".7" stroke="none"/>
+    <path d="M90 143h105l22-4h77m176-40h55l23-3h52M221 89h60m-23 4h53m178 51h92" opacity=".58"/>
+    <path stroke-width="1.65" stroke-linecap="round" d="M248 63q9-1 13 5 4-10 14-11m7-17q7-1 11 4 3-7 11-8m-85 12q6 0 9 4 2-6 9-7"/>
+    <use href="#wing"/><use href="#wing" transform="translate(798 0) scale(-1 1)"/>
+    <path fill="#e4f0fb" d="M294 173h210v124H294z"/>
+    <path fill="url(#windows)" d="M297 174h204v120H297z"/>
+    <path d="M291 173h216v-5H291zM294 179h210m-210 27h210m-210 66h210"/>
+    <path d="M399 76V16m0 2q11 5 22 1v12q-10 5-22-1" fill="#aec9e0"/>
+    <path fill="#eef6fb" d="M359 82h80v147h-80zM351 75h96v6h-96zM356 72h86v3h-86z"/>
+    <path fill="url(#hatch)" d="M360 82h78v6h-78z"/>
+    <path fill="url(#windows)" d="M364 106h70v105h-70z"/>
+    <path d="M356 103h86v3h-86zM359 91h80m-80 39h80m-80 39h80m-80 20h80"/>
+    <path fill="#edf5fd" d="M333 197h132v99H333zM328 193h142v6H328z"/>
+    <path fill="url(#hatch)" d="M333 199h132v5H333z"/>
+    <text x="401" y="221" text-anchor="middle" font-size="16" font-weight="bold" font-family="KaiTi,serif" fill="#49779e" stroke="none" letter-spacing="5">南开大学</text>
+    <path d="M329 228h140v5H329zM329 287h140v4H329zm-3 4h146v4H326zm-4 4h154v4H322zm-4 4h162v4H318z"/>
+    <g transform="translate(345 233)">
+      <use href="#column"/><use href="#column" x="19"/><use href="#column" x="38"/><use href="#column" x="57"/><use href="#column" x="76"/><use href="#column" x="95"/><path d="M109 0v54m4-54v54"/>
+    </g>
+    <use href="#grove" transform="translate(59 276)"/><use href="#grove" transform="translate(178 280) scale(.9 .85)"/>
+    <use href="#grove" transform="translate(530 278) scale(1.2 1.16)"/>
+    <use href="#grove" transform="translate(254 287) scale(.65 .59)"/>
+    <use href="#grove" transform="translate(494 286) scale(.68 .66)"/>
+    <path fill="#dcebf7" d="M0 300h318l-9 5H0zm600 0H480l9 5h111"/>
+    <path d="M50 310h206m11 0h37m198 0h98m-286-7-31 17m200-17 31 17m-162-8h89m-108 5h81"/>
+  </g>
+</svg>
